@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Mario Delgado mesonero</h1>
+<h1 align="center">Hi 👋, I'm Mario Delgado Mesonero</h1>
 <h3 align="center">A apassionate devolper, my goal is to improve and make others' lives easier.</h3>
 
 - 🔭 I’m currently studying **vocational traning, SMR**
